@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+:root {
+  font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  color-scheme: white;
+}
+
+body {
+  margin: 0;
+  background-color: whitesmoke;
+  overflow-x: hidden;
+}
